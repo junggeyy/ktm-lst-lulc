@@ -1,0 +1,26 @@
+season,year_start,year_end,interval,from_class_id,from_class_name,to_class_id,to_class_name,transition_label,pixel_count,area_km2,mean_lst_t1_C,mean_lst_t2_C,mean_deltaT_C,median_deltaT_C,std_deltaT_C,iqr_deltaT_C,mean_deltaZ
+DJF,2019,2024,2019-2024,1,Built-up,1,Built-up,Built-up → Built-up,97621,87.8589,17.689,18.0856,0.3966,0.3634,0.5387,0.635,0.1123
+DJF,2019,2024,2019-2024,1,Built-up,2,Water,Built-up → Water,93,0.0837,17.9878,17.9203,-0.0676,0.1047,0.9437,0.5653,-0.0472
+DJF,2019,2024,2019-2024,1,Built-up,3,Riverbed/Bare,Built-up → Riverbed/Bare,919,0.8271,19.1672,19.351,0.1838,0.2764,0.8971,1.0741,-0.0061
+DJF,2019,2024,2019-2024,1,Built-up,4,Cropland and grassland,Built-up → Cropland,7969,7.1721,18.1741,18.3739,0.1998,0.1503,0.6425,0.7792,0.0326
+DJF,2019,2024,2019-2024,1,Built-up,5,Forest and other wooded land,Built-up → Forest,150,0.135,15.458,15.1643,-0.2937,-0.052,1.1348,0.5137,-0.0347
+DJF,2019,2024,2019-2024,2,Water,1,Built-up,Water → Built-up,60,0.054,18.424,18.4362,0.0123,-0.0432,0.4149,0.6241,-0.0362
+DJF,2019,2024,2019-2024,2,Water,2,Water,Water → Water,120,0.108,17.1386,17.0031,-0.1355,-0.0973,0.4041,0.4921,-0.0405
+DJF,2019,2024,2019-2024,2,Water,3,Riverbed/Bare,Water → Riverbed/Bare,1,0.0009,19.3631,19.0377,-0.3254,-0.3254,0.0,0.0,-0.1766
+DJF,2019,2024,2019-2024,2,Water,4,Cropland and grassland,Water → Cropland,75,0.0675,18.2794,18.0972,-0.1822,-0.1349,0.376,0.5305,-0.094
+DJF,2019,2024,2019-2024,2,Water,5,Forest and other wooded land,Water → Forest,0,0.0,,,,,,,
+DJF,2019,2024,2019-2024,3,Riverbed/Bare,1,Built-up,Riverbed/Bare → Built-up,350,0.315,18.8042,19.5339,0.7296,0.6282,0.6916,0.9375,0.1819
+DJF,2019,2024,2019-2024,3,Riverbed/Bare,2,Water,Riverbed/Bare → Water,0,0.0,,,,,,,
+DJF,2019,2024,2019-2024,3,Riverbed/Bare,3,Riverbed/Bare,Riverbed/Bare → Riverbed/Bare,157,0.1413,19.8737,20.2443,0.3706,0.2383,0.6943,1.0058,0.0302
+DJF,2019,2024,2019-2024,3,Riverbed/Bare,4,Cropland and grassland,Riverbed/Bare → Cropland,31,0.0279,18.5815,18.6412,0.0597,0.1339,0.7641,0.6343,-0.0263
+DJF,2019,2024,2019-2024,3,Riverbed/Bare,5,Forest and other wooded land,Riverbed/Bare → Forest,3,0.0027,15.8762,13.2642,-2.6119,-3.7938,1.9156,2.1111,-0.7952
+DJF,2019,2024,2019-2024,4,Cropland and grassland,1,Built-up,Cropland → Built-up,19924,17.9316,18.1261,18.2573,0.1313,0.1035,0.6669,0.8288,0.0121
+DJF,2019,2024,2019-2024,4,Cropland and grassland,2,Water,Cropland → Water,19,0.0171,19.0658,17.0454,-2.0204,-3.0359,1.5804,3.0321,-0.7123
+DJF,2019,2024,2019-2024,4,Cropland and grassland,3,Riverbed/Bare,Cropland → Riverbed/Bare,1629,1.4661,19.1752,19.6733,0.4981,0.4061,1.1433,1.239,0.0949
+DJF,2019,2024,2019-2024,4,Cropland and grassland,4,Cropland and grassland,Cropland → Cropland,133951,120.5559,18.4886,18.5547,0.0661,0.0236,0.7423,0.8865,-0.0211
+DJF,2019,2024,2019-2024,4,Cropland and grassland,5,Forest and other wooded land,Cropland → Forest,5635,5.0715,16.7683,16.4701,-0.2982,-0.2662,0.6723,0.7952,-0.0804
+DJF,2019,2024,2019-2024,5,Forest and other wooded land,1,Built-up,Forest → Built-up,276,0.2484,15.9481,16.4325,0.4844,0.306,0.857,1.0245,0.1993
+DJF,2019,2024,2019-2024,5,Forest and other wooded land,2,Water,Forest → Water,0,0.0,,,,,,,
+DJF,2019,2024,2019-2024,5,Forest and other wooded land,3,Riverbed/Bare,Forest → Riverbed/Bare,127,0.1143,17.5812,18.8385,1.2573,1.5745,1.0733,1.7494,0.393
+DJF,2019,2024,2019-2024,5,Forest and other wooded land,4,Cropland and grassland,Forest → Cropland,16103,14.4927,16.8164,16.9129,0.0964,0.0401,0.7779,0.8375,0.0451
+DJF,2019,2024,2019-2024,5,Forest and other wooded land,5,Forest and other wooded land,Forest → Forest,174784,157.3056,13.5895,13.0446,-0.5448,-0.5347,0.5731,0.7288,-0.0526

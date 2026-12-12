@@ -1,0 +1,20 @@
+.DS_Store
+# Notebook checkpoints and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Temporary processing files
+gee_cache/
+*.part
+*.tmp
+*.log
+

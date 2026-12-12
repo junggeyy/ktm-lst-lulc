@@ -1,0 +1,26 @@
+season,year_start,year_end,interval,from_class_id,from_class_name,to_class_id,to_class_name,transition_label,pixel_count,area_km2,mean_lst_t1_C,mean_lst_t2_C,mean_deltaT_C,median_deltaT_C,std_deltaT_C,iqr_deltaT_C,mean_deltaZ
+MAM,2004,2009,2004-2009,1,Built-up,1,Built-up,Built-up → Built-up,53668,48.3012,29.2752,28.2066,-1.0686,-1.21,0.9932,1.1499,-0.4735
+MAM,2004,2009,2004-2009,1,Built-up,2,Water,Built-up → Water,16,0.0144,27.2032,26.3779,-0.8252,-1.3203,1.3314,1.4138,-0.358
+MAM,2004,2009,2004-2009,1,Built-up,3,Riverbed/Bare,Built-up → Riverbed/Bare,200,0.18,30.125,28.9646,-1.1604,-1.219,0.9052,1.2116,-0.5189
+MAM,2004,2009,2004-2009,1,Built-up,4,Cropland and grassland,Built-up → Cropland,4801,4.3209,29.1514,29.4209,0.2695,0.141,1.4947,1.9226,-0.1357
+MAM,2004,2009,2004-2009,1,Built-up,5,Forest and other wooded land,Built-up → Forest,49,0.0441,26.1444,25.2718,-0.8726,-0.8929,1.0759,1.6657,-0.3419
+MAM,2004,2009,2004-2009,2,Water,1,Built-up,Water → Built-up,26,0.0234,27.4531,25.355,-2.0981,-2.6782,1.2462,2.1608,-0.6828
+MAM,2004,2009,2004-2009,2,Water,2,Water,Water → Water,66,0.0594,24.4699,23.9945,-0.4755,-0.4313,1.0746,1.2177,-0.1984
+MAM,2004,2009,2004-2009,2,Water,3,Riverbed/Bare,Water → Riverbed/Bare,0,0.0,,,,,,,
+MAM,2004,2009,2004-2009,2,Water,4,Cropland and grassland,Water → Cropland,1,0.0009,26.2828,26.9208,0.638,0.638,0.0,0.0,0.0322
+MAM,2004,2009,2004-2009,2,Water,5,Forest and other wooded land,Water → Forest,13,0.0117,26.2027,25.1676,-1.0351,-0.9898,0.7565,0.8998,-0.3841
+MAM,2004,2009,2004-2009,3,Riverbed/Bare,1,Built-up,Riverbed/Bare → Built-up,196,0.1764,30.5749,29.8384,-0.7364,-0.6976,0.9666,1.2625,-0.4247
+MAM,2004,2009,2004-2009,3,Riverbed/Bare,2,Water,Riverbed/Bare → Water,0,0.0,,,,,,,
+MAM,2004,2009,2004-2009,3,Riverbed/Bare,3,Riverbed/Bare,Riverbed/Bare → Riverbed/Bare,114,0.1026,32.5481,31.5923,-0.9558,-1.1581,0.7824,1.1298,-0.5316
+MAM,2004,2009,2004-2009,3,Riverbed/Bare,4,Cropland and grassland,Riverbed/Bare → Cropland,18,0.0162,29.8565,30.0101,0.1536,0.2779,1.3152,1.0718,-0.1832
+MAM,2004,2009,2004-2009,3,Riverbed/Bare,5,Forest and other wooded land,Riverbed/Bare → Forest,1,0.0009,23.775,24.5142,0.7392,0.7392,0.0,0.0,0.1236
+MAM,2004,2009,2004-2009,4,Cropland and grassland,1,Built-up,Cropland → Built-up,16539,14.8851,28.8141,29.1529,0.3388,0.1094,1.5457,1.9127,-0.1094
+MAM,2004,2009,2004-2009,4,Cropland and grassland,2,Water,Cropland → Water,49,0.0441,27.3157,27.1521,-0.1636,-0.1213,1.1625,1.7392,-0.1955
+MAM,2004,2009,2004-2009,4,Cropland and grassland,3,Riverbed/Bare,Cropland → Riverbed/Bare,13,0.0117,29.8768,29.2173,-0.6594,-1.0334,1.0708,1.4424,-0.387
+MAM,2004,2009,2004-2009,4,Cropland and grassland,4,Cropland and grassland,Cropland → Cropland,177620,159.858,27.9008,29.3061,1.4052,1.1682,1.7079,2.0707,0.1813
+MAM,2004,2009,2004-2009,4,Cropland and grassland,5,Forest and other wooded land,Cropland → Forest,10953,9.8577,26.429,26.7616,0.3326,0.1342,1.495,1.7215,-0.0481
+MAM,2004,2009,2004-2009,5,Forest and other wooded land,1,Built-up,Forest → Built-up,345,0.3105,27.2322,29.3843,2.1521,2.3493,2.1622,3.2889,0.3857
+MAM,2004,2009,2004-2009,5,Forest and other wooded land,2,Water,Forest → Water,7,0.0063,25.0126,23.9971,-1.0154,-1.2868,1.1062,1.2282,-0.3477
+MAM,2004,2009,2004-2009,5,Forest and other wooded land,3,Riverbed/Bare,Forest → Riverbed/Bare,0,0.0,,,,,,,
+MAM,2004,2009,2004-2009,5,Forest and other wooded land,4,Cropland and grassland,Forest → Cropland,15926,14.3334,26.856,27.9442,1.0882,0.8414,1.6141,1.9174,0.1296
+MAM,2004,2009,2004-2009,5,Forest and other wooded land,5,Forest and other wooded land,Forest → Forest,179376,161.4384,22.6724,22.6743,0.0019,-0.1052,1.2893,1.5257,-0.0316

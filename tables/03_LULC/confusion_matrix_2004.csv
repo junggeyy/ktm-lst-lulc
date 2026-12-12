@@ -1,0 +1,6 @@
+,Pred_1_Built-up,Pred_2_Water,Pred_3_Riverbed,Pred_4_Cropland,Pred_5_Forest a
+Ref_1_Built-up,17423,8,56,2825,11
+Ref_2_Water,0,11,0,2,6
+Ref_3_Riverbed,0,0,0,0,0
+Ref_4_Cropland,1771,1,5,30346,2136
+Ref_5_Forest a,16,0,0,2678,36685
