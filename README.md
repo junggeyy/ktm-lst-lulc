@@ -2,7 +2,17 @@
 
 This study examines how land use and land cover (LULC) changed in Kathmandu District from 2004 to 2024 and how those changes relate to land surface temperature (LST). It compares five epochs (2004, 2009, 2014, 2019, and 2024) during the pre-monsoon season (March–May) and winter (December–February). The analysis tracks built-up expansion, temperature differences among land-cover classes, and changes in the district’s thermal hotspots.
 
-*This study is ongoing. Results and interpretations are preliminary and may change as independent validation and analysis continue.*
+# Preliminary Results
+
+### Land cover in 2004 and 2024
+
+![Kathmandu District land cover in 2004 and 2024](figures/03_LULC/Kathmandu%202year%20LULC.png)
+*Figure 1: Mapped built-up land in Kathmandu District roughly doubled, from 53 km² in 2004 to 106 km² in 2024.*
+
+### Pre-monsoon land surface temperature in 2004 and 2024
+
+![Kathmandu District pre-monsoon land surface temperature in 2004 and 2024](figures/02_LST/Kathmandu%202year%20MAM%20LST%20.png)
+*Figure 2: During March–May, district-average land surface temperature was about 26.0 °C in 2004 and 29.4 °C in 2024 in the scene-offset-adjusted Landsat composites.*
 
 ## Repository contents
 
